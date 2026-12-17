@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="KOHR">
+  <defs>
+    <linearGradient id="kohrChrome" x1="12%" y1="6%" x2="88%" y2="94%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="18%" stop-color="#dce2e9"/>
+      <stop offset="38%" stop-color="#76818e"/>
+      <stop offset="52%" stop-color="#f7f9fc"/>
+      <stop offset="72%" stop-color="#8c96a3"/>
+      <stop offset="88%" stop-color="#e3e8ee"/>
+      <stop offset="100%" stop-color="#a8b1bc"/>
+    </linearGradient>
+    <linearGradient id="kohrHi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.75"/>
+    </linearGradient>
+    <clipPath id="kohrInner">
+      <circle cx="60" cy="60" r="46.5"/>
+    </clipPath>
+    <filter id="kohrGlow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#000000" flood-opacity="0.65"/>
+    </filter>
+  </defs>
+  <g filter="url(#kohrGlow)">
+    <!-- Outer slender chrome ring (O) -->
+    <circle cx="60" cy="60" r="49" fill="none" stroke="url(#kohrChrome)" stroke-width="5.2"/>
+    <circle cx="60" cy="60" r="51.2" fill="none" stroke="url(#kohrHi)" stroke-width="0.9"/>
+    <!-- Interwoven K-H-R slender chrome rails clipped cleanly to ring -->
+    <g clip-path="url(#kohrInner)" fill="none" stroke-linecap="butt" stroke-linejoin="miter">
+      <!-- Vertical double stem (K / H left) -->
+      <path d="M40 10 V110 M51 10 V110" stroke="url(#kohrChrome)" stroke-width="5.2"/>
+      <!-- Upper-right double diagonal arm (K upper) -->
+      <path d="M51 54 L94 11 M51 67 L102 16" stroke="url(#kohrChrome)" stroke-width="5.2"/>
+      <!-- Lower-left diagonal accent -->
+      <path d="M40 68 L18 90" stroke="url(#kohrChrome)" stroke-width="5.0"/>
+      <!-- Lower-middle subtle diagonal strut -->
+      <path d="M51 88 L66 73" stroke="url(#kohrChrome)" stroke-width="4.6"/>
+      <!-- Lower-right double curved arch (h) -->
+      <path d="M55 66 Q80 76 77 110 M64 59 Q92 72 89 110" stroke="url(#kohrChrome)" stroke-width="5.0"/>
+      <!-- Right curved shoulder arm (r) -->
+      <path d="M68 57 Q86 52 110 53 M78 67 Q94 64 110 65" stroke="url(#kohrChrome)" stroke-width="4.8"/>
+      <!-- Specular chrome bevel highlights -->
+      <path d="M38.2 10 V110 M49.2 10 V110 M51 52.2 L94 9.2 M51 65.2 L102 14.2 M55 64.2 Q80 74.2 77 110 M64 57.2 Q92 70.2 89 110 M68 55.2 Q86 50.2 110 51.2 M78 65.2 Q94 62.2 110 63.2" stroke="url(#kohrHi)" stroke-width="0.9"/>
+    </g>
+  </g>
+</svg>
