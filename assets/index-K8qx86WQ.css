@@ -7,3 +7,5 @@
 .kohrMarque{display:inline-flex;align-items:center;gap:7px;font-family:"Cinzel","Times New Roman",serif;font-weight:700;font-size:1.18em;letter-spacing:.26em;background:linear-gradient(180deg,#ffffff 0%,#dfe6ef 42%,#9aa5b4 58%,#f4f7fb 82%,#c5ceda 100%);-webkit-background-clip:text;background-clip:text;color:transparent;vertical-align:middle}
 .kohrCrestSm{width:19px;height:19px;display:inline-block;flex:0 0 auto;vertical-align:middle;filter:drop-shadow(0 1px 3px rgba(0,0,0,.6))}
 @media (max-width:640px){.kohrCrest{width:30px;height:30px}.kohrWordmark{font-size:20px;letter-spacing:.18em}}
+.kohrBrandText{display:inline-flex;flex-direction:column;gap:3px}
+.kohrDriver{font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(232,238,245,.78)}
