@@ -1,0 +1,33 @@
+{
+  "name": "Koh-RTA — Real-time Attack",
+  "short_name": "Koh-RTA",
+  "description": "Game đua xe 3D WebGL 2 thuộc hệ sinh thái KOHR — chinh phục cung đường đèo 24 km trên siêu xe KOHR Apex R1.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#131818",
+  "theme_color": "#131818",
+  "categories": ["games", "racing"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
